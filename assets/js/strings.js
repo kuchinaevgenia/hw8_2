@@ -17,3 +17,8 @@ const fileNames = [
 ];
 
 const fileNamesWeb = fileNames.filter((item) => item.endsWith(".html"));
+
+let cities = "Київ, Львів, Одеса, Харків";
+const citiesArr = cities.split(", ");
+citiesArr.push("Дніпро");
+cities = citiesArr.join(" - ");
